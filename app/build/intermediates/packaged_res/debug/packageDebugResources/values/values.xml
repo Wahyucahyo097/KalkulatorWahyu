@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#0B69FF</color>
+    <color name="background_color">#F5F7FB</color>
+    <color name="primaryText">#12263A</color>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="secondaryText">#6B7A86</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="transparent">#00000000</color>
+    <string name="app_name">Kalkulator Wahyu</string>
+    <style name="CalcButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetRight">0dp</item>
+    </style>
+    <style name="CalcButtonEqual" parent="CalcButton">
+        <item name="android:layout_columnSpan">1</item>
+        <item name="android:backgroundTint">@color/accent</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+    <style name="CalcButtonOperator" parent="CalcButton">
+        <item name="android:backgroundTint">@color/purple_500</item>
+        <item name="android:textColor">@android:color/white</item>
+    </style>
+    <style name="CalcButtonSecondary" parent="CalcButton">
+        <item name="android:backgroundTint">@color/teal_200</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+    <style name="CalcButtonZero" parent="CalcButton">
+        <item name="android:layout_columnSpan">2</item>
+    </style>
+    <style name="Theme.KalkulatorWahyu" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/primaryText</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">@color/background_color</item>
+        <item name="android:windowBackground">@color/background_color</item>
+    </style>
+</resources>

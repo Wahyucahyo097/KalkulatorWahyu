@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.wahyu.kalkulatorwahyu.app-mergeDebugResources-2:/values-w600dp-land-v13/values-w600dp-land-v13.xml",
+            "map": [
+                {
+                    "source": "D:\\Android\\Project\\.gradle\\caches\\9.0-milestone-1\\transforms\\e9393cb5b278228fb296c96dd3138da9\\transformed\\material-1.12.0\\res\\values-w600dp-land-v13\\values-w600dp-land-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "54",
+                        "endOffsets": "105"
+                    }
+                }
+            ]
+        }
+    ]
+}

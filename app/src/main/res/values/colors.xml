@@ -1,0 +1,12 @@
+<resources>
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="background_color">#F5F7FB</color>
+    <color name="primaryText">#12263A</color>
+    <color name="secondaryText">#6B7A86</color>
+    <color name="accent">#0B69FF</color>
+    <color name="transparent">#00000000</color>
+</resources>
